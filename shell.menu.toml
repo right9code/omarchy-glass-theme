@@ -1,0 +1,13 @@
+[menu]
+background                = "#1a2734"
+background-alpha          = 0.84
+text                      = "#e9f2f8"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.9
+scrim                     = "#0b1017"
+scrim-alpha               = 0.45
+selected-background       = "#e9f2f8"
+selected-background-alpha = 0.1
+selected-text             = "#7fd4f5"
+selected-border           = "hyprland.active-border-foreground"
+selected-border-alpha     = 0.3

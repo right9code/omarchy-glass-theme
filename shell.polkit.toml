@@ -1,0 +1,11 @@
+[polkit]
+background       = "#1a2734"
+background-alpha = 0.86
+text             = "#e9f2f8"
+text-error       = "#ff8b97"
+border           = "hyprland.active-border"
+border-error     = "#ff8b97"
+border-alpha     = 0.9
+scrim            = "#0b1017"
+scrim-alpha      = 0.45
+accent           = "#7fd4f5"

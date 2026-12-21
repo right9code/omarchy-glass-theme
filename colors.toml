@@ -1,0 +1,37 @@
+# Glass: frosted cool blues on smoked-glass navy.
+# Built for translucent windows and blurred panels, and it still reads
+# cleanly in every app when the glass is turned off.
+mode = "dark"
+
+accent = "#7fd4f5"
+selection = "#223d52"
+muted = "#8fa3b5"
+
+background = "#0f161e"
+dark_background = "#0b1017"
+darker_background = "#070b10"
+lighter_background = "#1a2734"
+
+foreground = "#e9f2f8"
+dark_foreground = "#8698aa"
+light_foreground = "#c9d8e5"
+bright_foreground = "#ffffff"
+
+hyprland_active_border = "rgba(7fd4f5ee) rgba(c9ecffdd) rgba(4fa8ccee) 45deg"
+hyprland_inactive_border = "rgba(5d738699)"
+
+red = "#ff8b97"
+yellow = "#f7d98c"
+orange = "#ffb384"
+green = "#96e2b5"
+cyan = "#8ae3e3"
+blue = "#90b9ff"
+magenta = "#d8a8ff"
+brown = "#bda690"
+
+bright_red = "#ffb0b8"
+bright_yellow = "#ffe9b0"
+bright_green = "#b4efcb"
+bright_cyan = "#a9f0f0"
+bright_blue = "#b1ccff"
+bright_magenta = "#e6c7ff"

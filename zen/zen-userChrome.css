@@ -1,0 +1,80 @@
+/* omarchy-zen-theme: glass */
+/* Zen Browser look for the Glass Omarchy theme.
+ * Installed into chrome/userChrome.css by the theme extras hook.
+ * Zen writes each workspace gradient as inline styles on these elements, so
+ * the overrides below use !important to win over them. */
+
+:root,
+#zen-browser-background,
+#zen-toolbar-background {
+  --zen-main-browser-background: #0f161e !important;
+  --zen-main-browser-background-old: #0f161e !important;
+  --zen-main-browser-background-toolbar: #0f161e !important;
+  --zen-main-browser-background-toolbar-old: #0f161e !important;
+  --zen-background-opacity: 1 !important;
+  --zen-grainy-background-opacity: 0 !important;
+}
+
+/* Frosted-glass gradient: smoky slate top, deep navy middle, icy cyan glow
+ * at the bottom of the sidebar. */
+#zen-browser-background {
+  --zen-main-browser-background: linear-gradient(170deg, #223d52 0%, #0f161e 48%, #1b4a63 100%) !important;
+}
+
+#zen-toolbar-background {
+  --zen-main-browser-background-toolbar: linear-gradient(170deg, #1a2734 0%, #0f161e 55%, #14384c 100%) !important;
+}
+
+:root,
+zen-workspace {
+  --zen-primary-color: #7fd4f5 !important;
+  --zen-branding-bg: #0f161e !important;
+  --zen-branding-bg-reverse: #e9f2f8 !important;
+  --zen-colors-primary: #1a2734 !important;
+  --zen-colors-secondary: #223d52 !important;
+  --zen-colors-tertiary: #0b1017 !important;
+  --zen-colors-border: rgba(201, 236, 255, 0.18) !important;
+  --zen-themed-toolbar-bg-transparent: #0f161e !important;
+  --zen-urlbar-background: #1a2734 !important;
+  --zen-colors-input-bg: #0b1017 !important;
+  --zen-input-border-color: rgba(201, 236, 255, 0.25) !important;
+  --zen-dialog-background: #0b1017 !important;
+  --zen-in-content-dialog-background: #0b1017 !important;
+  --toolbox-textcolor: #e9f2f8 !important;
+  --toolbar-color: #e9f2f8 !important;
+  --toolbar-color-scheme: dark !important;
+  --tab-selected-color-scheme: dark !important;
+}
+
+/* At startup Zen can resolve text variables before the scheme settles. */
+#navigator-toolbox,
+#titlebar,
+#zen-appcontent-navbar-container,
+#urlbar-input,
+.tabbrowser-tab .tab-label {
+  color: #e9f2f8 !important;
+}
+
+/* Pin Zen's light/dark choice to the theme; web content keeps its own. */
+:root,
+:root panel,
+:root menupopup,
+#browser,
+zen-workspace,
+.zen-browser-generic-background,
+#urlbar[breakout-extend],
+#zen-toast-container {
+  color-scheme: dark !important;
+}
+
+/* Frosted hairline edge on the sidebar, like the theme's icy borders. */
+#navigator-toolbox {
+  border-inline-end: 1px solid rgba(127, 212, 245, 0.16) !important;
+}
+
+/* Icy focus ring on the address bar, matching Glass's controls. */
+#urlbar[breakout-extend] > #urlbar-background,
+#urlbar:focus-within > #urlbar-background {
+  outline: 1px solid rgba(127, 212, 245, 0.7) !important;
+  outline-offset: -1px !important;
+}
